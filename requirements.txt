@@ -1,0 +1,14 @@
+torch
+numpy
+matplotlib
+anytree
+tqdm
+
+
+torchvision
+tqdm
+numpy
+pillow
+
+# Hugging Face (for ImageNet-1k mirror)
+datasets>=2.19.0

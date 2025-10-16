@@ -1,0 +1,4 @@
+data/imagenet_catdog_hf/train/[classname]/[images]
+	e.g. (data/imagenet_catdog_hf/train/n02086079/n02086079_000002.jpg)
+data/imagenet_catdog_hf/validation/[classname]/[images]
+	e.g. (data/imagenet_catdog_hf/train/n02128925/n02128925_000001.jpg)

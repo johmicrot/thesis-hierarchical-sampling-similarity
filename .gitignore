@@ -1,0 +1,51 @@
+# --- Python bytecode / cache ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+
+# --- Virtual envs / Poetry / Conda ---
+.venv/
+venv/
+env/
+.conda/
+conda-env/
+.pyenv/
+.poetry/
+.poetry-cache/
+
+# --- dotenv / secrets ---
+.env
+.env.*
+*.env
+
+# --- Build / packaging ---
+build/
+dist/
+.eggs/
+*.egg-info/
+*.egg
+pip-wheel-metadata/
+
+# --- IDE / editor junk ---
+# PyCharm / IntelliJ
+.idea/
+*.iml
+
+
+# --- Logs ---
+logs/
+*.log
+
+# --- Training artifacts ---
+results/
+*.pt
+*.pth
+*.ckpt
+
+# --- Data (keep layout docs & hierarchy) ---
+data/**
+!data/data_layout.txt
+!data/catdog_hierarchy.json
+!data/README*
+!data/*.md
